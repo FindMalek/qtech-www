@@ -5,13 +5,14 @@ import type { Metadata, Viewport } from "next"
 import { geistMono, geistSans } from "@/config/fonts"
 import { siteConfig } from "@/config/site"
 
+import { NewsletterPopupProvider } from "@/components/app/newsletter-popup-provider"
 import { Analytics } from "@/components/layout/analytics"
 import { Footer } from "@/components/layout/footer"
+import { Glitchtip } from "@/components/layout/glitchtip"
 import { LayoutWrapper } from "@/components/layout/layout-wrapper"
 import { Navbar } from "@/components/layout/navbar"
 import { TailwindIndicator } from "@/components/layout/tailwind-indicator"
 import { Toaster } from "@/components/ui/sonner"
-import { NewsletterPopupProvider } from "@/components/app/newsletter-popup-provider"
 
 interface RootLayoutProps {
   children: React.ReactNode
@@ -85,6 +86,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
             <Footer />
           </div>
           <Analytics />
+          <Glitchtip />
           <Toaster />
           <TailwindIndicator />
           <NewsletterPopupProvider />
